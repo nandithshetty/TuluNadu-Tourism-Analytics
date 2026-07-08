@@ -81,3 +81,28 @@ venv.bak/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Confidential & Secrets (API Keys, private data, local databases, certificates)
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.env*
+*creds*
+*credential*
+*secret*
+*confidential*
+secrets/
+credentials/
+config/local.json
+config/secrets.json
+auth/
+oauth/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
