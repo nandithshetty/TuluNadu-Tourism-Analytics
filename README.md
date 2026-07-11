@@ -100,3 +100,5 @@ Since monthly visitor logs are highly fragmented, we developed a **Seasonal Weig
 5. **05_correlation_matrix.png**: Pearson matrix of search interest indices against visitor arrivals.
 6. **06_district_comparison_bar.png**: Cumulative tourist arrival totals for Dakshina Kannada and Udupi (2015-2024).
 7. **07_tourism_forecast.png**: 12-month SARIMAX forecasting plot with 95% confidence intervals.
+
+<!-- git contribution test -->
